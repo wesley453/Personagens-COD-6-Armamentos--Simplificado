@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styleswea.css"> <!-- Mantenha os estilos da segunda página -->
+    <title>DevClub Store</title>
+    <style>
+        /* Adicione estilos se necessário */
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Operadores Premium</div>
+        <nav>
+            <ul>
+                <li><a href="##" onclick="showSection('home')">Home</a></li>
+                <li><a href="##" onclick="showSection('products')">Produtos</a></li>
+                <li><a href="##" onclick="showSection('weapons')">Armas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <!-- Seção da Primeira Página -->
+        <div id="home">
+            <div class="tech-circle">
+                <div class="circle"></div>
+                <div class="circle"></div>
+                <div class="circle"></div>
+                <div class="circle"></div>
+            </div>
+
+            <div class="list">
+                <div class="item active">
+                    <div class="product-img">
+                        <img src="./img/Oper1.png" alt="mww3">
+                    </div>
+                    <div class="content">
+                        <p class="product-tag">Novo Lançamento MWII</p>
+                        <p class="product-name">Operadora Lockpick</p>
+                        <p class="description">
+                            Pacote de Operadora Lockpick, ainda será possível jogar a Campanha de sucesso do jogo antes do
+                            lançamento oficial.
+                            As reservas antecipadas desbloqueiam o Acesso Antecipado à Campanha.
+                            Prepare-se para tudo: desbloqueie a Lockpick, jogue a Campanha antecipadamente e tenha tudo a
+                            seu dispor.
+                        </p>
+                        <a href="##" class="btn" onclick="showSection('weapons')">Saiba Mais</a>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="product-img">
+                        <img src="./img/Oper2.png" alt="Operador">
+                    </div>
+                    <div class="content">
+                        <p class="product-tag">Skin Premium</p>
+                        <p class="product-name">horripilante Alone </p>
+                        <p class="description">O horripilante Alone funde três corpos em um só em uma horrível Operator Skin
+                            mutante que se anima
+                            com sangue pingando e um pulso estático. Alone se junta a KorTac como um mutante zumbificado,
+                            seu desdém por conversa fiada é percebido por meio do movimento de finalização "Throat Rip".</p>
+                        <a href="##" class="btn" onclick="showSection('weapons')">Saiba Mais</a>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="product-img">
+                        <img src="./img/Operator-.png" alt="Vision Pro">
+                    </div>
+                    <div class="content">
+                        <p class="product-tag">Passe Batalha</p>
+                        <p class="product-name">Shaded Soldier (Makarov)</p>
+                        <p class="description">Makarov está tramando algo ao vestir esse uniforme tático completo com uma
+                            máscara facial para
+                            evitar tiros na cabeça e identificação. No entanto, ele não consegue resistir a deixar um cartão de visitas,
+                            na forma de adesivos Combat Viper presos ao seu equipamento e à manga da jaqueta.</p>
+                        <a href="##" class="btn" onclick="showSection('weapons')">Saiba Mais</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="arrows">
+                <button class="arrow-btn" id="prev">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="##fff" class="bi bi-caret-left-fill"
+                        viewBox="0 0 16 16">
+                        <path d="m3.86 8.753 5.482 4.796c.646.566 1.658.106 1.658-.753V3.204a1 1 0 0 0-1.659-.753l-5.48 4.796a1 1 0 0 0 0 1.506z" />
+                    </svg>
+                </button>
+                <button class="arrow-btn" id="next">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="##fff" class="bi bi-caret-right-fill" viewBox="0 0 16 16">
+                        <path d="m12.14 8.753-5.482 4.796c-.646.566-1.658.106-1.658-.753V3.204a1 1 0 0 1 1.659-.753l5.48 4.796a1 1 0 0 1 0 1.506z" />
+                    </svg>
+                </button>
+            </div>
+
+            <div class="indicators">
+                <div class="numbers">01</div>
+                <div class="dots">
+                    <div class="dot active"></div>
+                    <div class="dot"></div>
+                    <div class="dot"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Seção da Segunda Página -->
+        <div id="weapons" class="hidden">
+            <header>
+                <div class="product-name floating">Battle Pass Premium Weapon</div>
+            </header>
+
+            <main class="container">
+                <div class="tech-circle">
+                    <div class="circle"></div>
+                    <div class="circle"></div>
+                    <div class="circle"></div>
+                    <div class="circle"></div>
+                </div>
+
+                <div class="list">
+                    <div class="item active">
+                        <div class="product-img">
+                            <img src="./img/Riverter.png" alt="mww3">
+                        </div>
+                        <div class="content">
+                            <div class="product-tag weapon-model">Weapon Model</div>
+                            <div class="product-name neon-zoom">XM4</div>
+                            <p class="description">
+                                É um fuzil de assalto versátil e popular em jogos da série Call of Duty,
+                                conhecida por seu baixo recuo e boa cadência de tiro, o que a torna fácil de controlar e eficaz
+                                em diversas situações de combate, do corpo a corpo à média distância. É uma arma que se destaca pela consistência, oferecendo um
+                                equilíbrio entre dano e controle.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="item">
+                        <div class="product-img">
+                            <img src="./img/superi.png" alt="Operador">
+                        </div>
+                        <div class="content">
+                            <div class="product-tag weapon-model">Weapon Model</div>
+                            <div class="product-name neon-zoom">Superi 46</div>
+                            <p class="description">A Superi 46 é uma Submetralhadora (SMG) caracterizada por sua extrema
+                                velocidade e
+                                mobilidade, ideal para jogadores agressivos, com alta velocidade de movimento e mira rápida,
+                                embora com menor cadência e potência de fogo base. Para otimizar seu desempenho,
+                                é comum usar o cano curto, coronhas que aumentam a velocidade e a munição de alta
+                                granularidade para aumentar o alcance do dano. </p>
+                        </div>
+                    </div>
+
+                    <div class="item">
+                        <div class="product-img">
+                            <img src="./img/xm4.png" alt="Vision Pro">
+                        </div>
+                        <div class="content">
+                            <div class="product-tag weapon-model">Weapon Model</div>
+                            <div class="product-name neon-zoom">XM1</div>
+                            <p class="description">Esta é uma carabina PCP que possui vál ```html
+                            <p class="description">Esta é uma carabina PCP que possui válvula reguladora, permitindo o ajuste da
+                                potência conforme for a necessidade do tiro. Ela conta com magazine rotativo para facilitar os
+                                disparos. Seu magazine tem capacidade para até 7 chumbinhos. Acompanha ainda um adaptador monotiro caso
+                                não queira usar o magazine.</p>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </main>
+
+    <script>
+        function showSection(section) {
+            // Esconde todas as seções
+            document.getElementById('home').classList.add('hidden');
+            document.getElementById('weapons').classList.add('hidden');
+
+            // Mostra a seção selecionada
+            document.getElementById(section).classList.remove('hidden');
+        }
+    
+        // Inicialmente mostrar a primeira seção
+        showSection('home');
+    </script>
+
+    <script src="./scripts.js"></script>
+</body>
+</html>

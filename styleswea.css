@@ -1,0 +1,126 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #2b2b2b; 
+    color: #ffd3d3; 
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    background-color: #1a1a1a; 
+    padding: 10px 0;
+    text-align: center;
+    border-bottom: 2px solid #4a4a4a; 
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-5px); 
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+.floating {
+    animation: float 2s ease-in-out infinite; 
+    font-weight: bold; /
+}
+
+
+
+.logo {
+    font-size: 24px;
+    color: #545252; 
+    font-weight: bold;
+}
+
+.list {
+    display: flex;
+    flex-direction: column; 
+    align-items: center; 
+}
+
+.item {
+    margin: 20px 0; 
+    padding: 10px;
+    border: 1px solid #444; 
+    width: 80%; 
+    background-color: #333; 
+    border-radius: 8px; 
+    text-align: center; 
+    transition: transform 0.3s, box-shadow 0.3s; 
+}
+
+.item:hover {
+    transform: scale(1.02); 
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.2); 
+}
+
+.product-img {
+    width: 50%; 
+    margin: 0 auto; 
+}
+
+.product-img img {
+    width: 100%; 
+    height: auto; 
+    border-radius: 5px; 
+}
+
+.content {
+    margin-top: 10px; 
+}
+
+.product-tag,
+.product-name {
+    margin: 5px 0; 
+    font-size: 1.1em; 
+}
+
+.description {
+    font-size: 0.9em; 
+    line-height: 1.5; 
+}
+
+
+.item:focus {
+    outline: none; 
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.4); 
+}
+
+.weapon-model {
+    color: #0ff; 
+    text-shadow: 
+        0 0 5px #0ff, 
+        0 0 10px #0ff, 
+        0 0 15px #00f, 
+        0 0 20px #00f, 
+        0 0 25px #00f, 
+        0 0 30px #0ff, 
+        0 0 35px #0ff; 
+    font-weight: bold; 
+}
+
+.neon-zoom {
+    color: #0ff; 
+    text-shadow: 
+        0 0 5px #0ff, 
+        0 0 10px #0ff, 
+        0 0 15px #00f, 
+        0 0 20px #00f, 
+        0 0 25px #00f, 
+        0 0 30px #0ff, 
+        0 0 35px #0ff; 
+    font-weight: bold; 
+    transition: transform 0.3s; 
+}
+
+.neon-zoom:hover {
+    transform: scale(1.1); 
+}
+
+
